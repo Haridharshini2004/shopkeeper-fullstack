@@ -4,6 +4,34 @@ A full-stack shop for a small shop owner: a customer storefront, an admin
 dashboard for the shopkeeper, and a REST API with accounts and orders. No
 database server is needed; the API stores data in a JSON file.
 
+## Screenshots
+
+Taken from the running app with demo data.
+
+**Storefront**
+
+![Storefront home with search, categories and product grid](docs/screenshots/01-storefront.png)
+
+| Product quick view                                                | Cart                                         |
+| ----------------------------------------------------------------- | -------------------------------------------- |
+| ![Product quick view](docs/screenshots/02-product-quick-view.png) | ![Cart drawer](docs/screenshots/03-cart.png) |
+
+**My orders** (progress tracker and test-mode payment)
+
+![Customer order history with progress tracker](docs/screenshots/04-my-orders.png)
+
+**Admin dashboard**
+
+![Admin dashboard with revenue chart, status breakdown, top products and low stock](docs/screenshots/05-admin-dashboard.png)
+
+| Products                                                        | Edit product with image upload                                    |
+| --------------------------------------------------------------- | ----------------------------------------------------------------- |
+| ![Admin products table](docs/screenshots/06-admin-products.png) | ![Edit product modal](docs/screenshots/07-admin-product-edit.png) |
+
+**Admin orders** (status tabs and fulfilment actions)
+
+![Admin orders table](docs/screenshots/08-admin-orders.png)
+
 ### Run with Docker (everything in one command)
 
 ```bash
